@@ -16,6 +16,6 @@ public class QuantumLibTab {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> MAIN = TABS.register("main",
             () -> CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup." + QuantumLibReference.MODID + ".main"))
-                    .icon(() -> new ItemStack(Items.ENDER_PEARL))
+                    .icon(() -> new ItemStack(QuantumLibItems.QUBIT.get()))
                     .build());
 }
